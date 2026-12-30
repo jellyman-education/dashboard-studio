@@ -85,6 +85,42 @@
       "description": "Preview the design without editing controls before exporting.",
       "image": "screenshots/screenshot-04.jpg",
       "assetId": "dashboard-studio-4"
+    },
+    {
+      "title": "Ocean artwork",
+      "description": "Apply an illustrated ocean background and coordinating colour theme.",
+      "image": "screenshots/screenshot-05.jpg",
+      "assetId": "dashboard-studio-5"
+    },
+    {
+      "title": "Pattern backgrounds",
+      "description": "Use pattern-based artwork for a subtle dashboard foundation.",
+      "image": "screenshots/screenshot-06.jpg",
+      "assetId": "dashboard-studio-6"
+    },
+    {
+      "title": "Icon library",
+      "description": "Browse the 100 available icons and select graphics for the canvas.",
+      "image": "screenshots/screenshot-07.jpg",
+      "assetId": "dashboard-studio-7"
+    },
+    {
+      "title": "Title styling",
+      "description": "Customise title text and typography to match a dashboard design.",
+      "image": "screenshots/screenshot-08.jpg",
+      "assetId": "dashboard-studio-8"
+    },
+    {
+      "title": "Portrait canvas",
+      "description": "Switch to a 9:16 portrait canvas and adapt the layout.",
+      "image": "screenshots/screenshot-09.jpg",
+      "assetId": "dashboard-studio-9"
+    },
+    {
+      "title": "Light interface",
+      "description": "Switch the design interface into light mode.",
+      "image": "screenshots/screenshot-10.jpg",
+      "assetId": "dashboard-studio-10"
     }
   ]
 }
