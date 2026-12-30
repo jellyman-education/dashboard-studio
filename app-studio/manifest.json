@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "dashboard-studio",
+  "category": "Data & Visualisation",
+  "name": "Jellyman Dashboard Studio",
+  "icon": "▥",
+  "tagline": "Build polished Tableau dashboard backgrounds without starting from scratch.",
+  "purpose": "Design the visual foundation of a dashboard using a modular canvas, ready-made layouts, background artwork, icons and title styles. Export the finished background as a PNG and place it behind your Tableau worksheets, so you can focus on visual storytelling and analysis.",
+  "features": [
+    "20 ready-made dashboard layouts",
+    "60 backgrounds (40 image-based and 20 patterns)",
+    "100 icons and 24 title styles",
+    "Customisable layout cells and styling",
+    "Export a PNG background for Tableau"
+  ],
+  "steps": [
+    [
+      "Set the canvas",
+      "Choose the size and aspect ratio that match your intended Tableau dashboard."
+    ],
+    [
+      "Choose a layout",
+      "Start from a preset, or build your own arrangement by adding and adjusting cells."
+    ],
+    [
+      "Customise the design",
+      "Set colours, spacing, artwork, icons and titles to suit the dashboard’s purpose."
+    ],
+    [
+      "Preview and export",
+      "Check the layout without editing controls, then export the PNG."
+    ],
+    [
+      "Build in Tableau",
+      "Add the PNG as an image behind floating worksheets; align the charts with the designed cells."
+    ]
+  ],
+  "repository": "https://github.com/jellyman-education/dashboard-studio",
+  "launchUrl": "https://jellyman-education.github.io/dashboard-studio/",
+  "version": null,
+  "releaseNote": "Live site verified 30 December 2026",
+  "audience": "Tableau learners, dashboard developers and data visualisation designers.",
+  "why": "Separating background design from chart construction saves repetitive formatting time and helps establish a consistent visual hierarchy.",
+  "requirements": "A modern browser. Tableau Desktop or Tableau Public is needed only when incorporating the exported background into a dashboard.",
+  "examples": [
+    [
+      "Executive performance dashboard",
+      "A manager needs a single dashboard to review revenue, target attainment and monthly trends.",
+      "Choose an executive layout with KPI space at the top and larger cells for supporting trends. Export the design and layer Tableau charts over the image.",
+      "A structured, consistent dashboard background ready for worksheets."
+    ],
+    [
+      "Portfolio dashboard",
+      "A student wants to stand out with a polished space-themed or editorial-style visualisation.",
+      "Select a themed background, customise the colour palette and reserve areas for the main story and supporting views.",
+      "A distinctive dashboard foundation that supports the data story."
+    ]
+  ],
+  "tips": [
+    "Set the Tableau dashboard size before exporting the background.",
+    "Make sure text and charts have adequate contrast against your background.",
+    "The exported image is a design asset; it does not contain Tableau charts or data."
+  ],
+  "screenshots": [
+    {
+      "title": "Dashboard editor",
+      "description": "The live canvas, layout controls and styling tools.",
+      "image": "screenshots/screenshot-01.jpg",
+      "assetId": "dashboard-studio-1"
+    },
+    {
+      "title": "Layout library",
+      "description": "Browse the ready-made dashboard layout options.",
+      "image": "screenshots/screenshot-02.jpg",
+      "assetId": "dashboard-studio-2"
+    },
+    {
+      "title": "Executive layout",
+      "description": "A selected executive overview layout applied to the canvas.",
+      "image": "screenshots/screenshot-03.jpg",
+      "assetId": "dashboard-studio-3"
+    },
+    {
+      "title": "Export preview",
+      "description": "Preview the design without editing controls before exporting.",
+      "image": "screenshots/screenshot-04.jpg",
+      "assetId": "dashboard-studio-4"
+    }
+  ]
+}
